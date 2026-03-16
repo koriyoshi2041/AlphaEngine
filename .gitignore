@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+
+# Pytest
+.pytest_cache/
+
+# Claude
+.claude/
+
+# Data cache
+data/cache/
+
+# Output (keep PNGs for README)
+output/*.csv
+output/*.pkl
